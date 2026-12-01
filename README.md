@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Navya 👋
+Cybersecurity Engineering grad (GMU '26) and M.S. Digital Forensics candidate focused on
+**Governance, Risk & Compliance**: controls testing, risk assessment, and audit readiness.
 
-<!--
-**navya-pittu/navya-pittu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📂 Featured work
+| Project | What it shows |
+|---|---|
+| [NIST CSF 2.0 Gap Assessment](link) | Maturity scoring, ISO 27001/HIPAA mapping, exec roadmap |
+| [Controls Testing Workpapers](link) | Test procedures, sampling, evidence, findings |
+| [Risk Register Automation](link) | Python-generated heat maps & residual-risk reporting |
+| [AWS Compliance Evidence Collector](link) | Compliance-as-code mapped to NIST 800-53 |
+| [Security Policy Library](link) | Policies mapped to 800-53 / ISO 27001 controls |
+| [Incident Response Case Study](link) | IR report, MITRE ATT&CK mapping, escalation playbook |
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frameworks:** NIST CSF 2.0 · NIST 800-53 · ISO 27001:2022 · SOC 2 · HIPAA · COSO · MITRE ATT&CK
+**Tools:** Python · Splunk · AWS · Nessus · Wireshark · Excel
+📫 [LinkedIn](link) · navya.p0524@gmail.com
